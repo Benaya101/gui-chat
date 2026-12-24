@@ -1,1 +1,2 @@
-# gui-chat
+# Encrypted-chat
+Encrypted chat project
